@@ -12,6 +12,6 @@ featured: true
 ---
 
 <p>Climb aboard the festive Mid-Mo Tours bus and celebrate the joy of the Season with a Christmas Lights Tour!</p>
-<p class="mt-2">Listen to your favorite Christmas carols and reflect on Christ’s birth as we read from Luke 2. Enjoy a joyful
+<p class="mt-2">Listen to your favorite Christmas carols and reflect on Christ’s birth. Enjoy a joyful
 ride through Jefferson City’s most dazzling holiday lights and sights — from the glowing Governor’s Mansion
 and twinkling neighborhoods to a spectacular drive-through finale at Binder Park’s Festival of Lights<sup>*</sup>.</p>
